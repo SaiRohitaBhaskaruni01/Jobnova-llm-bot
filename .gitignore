@@ -1,0 +1,24 @@
+cat > .gitignore << 'EOF'
+# Node / build
+node_modules/
+dist/
+build/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+
+# Env & secrets
+.env
+.env.*.local
+
+# WhatsApp session (LocalAuth) — do NOT commit
+.wwebjs_auth/
+.sessions/
+.session/
+.session-*/ 
+
+# Puppeteer/Chrome odds
+.chrome/
+tmp/
+EOF
